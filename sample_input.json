@@ -1,0 +1,11 @@
+{
+  "claim_id": "CLM-001",
+  "patient_name": "John Doe",
+  "patient_id": "P12345",
+  "diagnosis": "",
+  "treatment_date": "2025-10-12",
+  "claim_amount": 15000,
+  "insurance_id": "INS9087",
+  "doctor_name": "Dr. Raj Verma",
+  "hospital_name": "City Care Hospital"
+}

@@ -1,0 +1,10 @@
+{
+  "missing_fields": [
+    "diagnosis"
+  ],
+  "inconsistencies": [
+    "Treatment date (2025-10-12) is in the future, which suggests the service has not yet occurred."
+  ],
+  "confidence_score": 35,
+  "summary": "This claim presents significant validation issues. The primary concern is a missing diagnosis, which is crucial for processing. Additionally, the treatment date is set for a future date, implying the service has not yet been rendered, making the claim potentially invalid for submission. These critical errors require immediate resolution before further processing."
+}
